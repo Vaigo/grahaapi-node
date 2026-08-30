@@ -1,0 +1,19 @@
+{
+  "name": "grahaapi",
+  "version": "0.1.0",
+  "description": "Vedic Astrology API client — Kundli, Panchang, Dasha, Kundli Milan, Muhurta, Numerology, Tarot and 237 endpoints. Hindi + English, free unlimited test mode.",
+  "type": "module",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "files": ["index.js", "index.d.ts", "README.md", "LICENSE"],
+  "engines": { "node": ">=18" },
+  "repository": { "type": "git", "url": "git+https://github.com/Vaigo/grahaapi-node.git" },
+  "homepage": "https://grahaapi.com",
+  "keywords": [
+    "vedic-astrology", "astrology-api", "kundli", "kundali", "panchang",
+    "horoscope", "jyotish", "dasha", "vimshottari", "kundli-matching",
+    "muhurta", "rahu-kaal", "numerology", "tarot", "hindi", "india"
+  ],
+  "author": "GrahaAPI (https://grahaapi.com)",
+  "license": "MIT"
+}
