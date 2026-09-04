@@ -6,6 +6,7 @@ Zero-dependency Node.js client for [GrahaAPI](https://grahaapi.com) — a Hindi-
 - 🇮🇳 **Hindi + English** in every response, Lahiri ayanamsa (Indian government standard)
 - ⏱ **Honest accuracy** — missing birth time returns a sunrise chart with an explicit accuracy flag, never silent guesses
 - 💰 Simple INR pricing, 1 call = 1 call on every endpoint ([pricing](https://grahaapi.com/pricing))
+- 🔭 Built by [Astro Shivanii](https://astroshivanii.com) — the practicing Vedic astrologer behind GrahaAPI; her consumer tools run on this same API
 
 ## Install
 
@@ -83,4 +84,4 @@ try {
 
 ## License
 
-MIT — © Astro Shivanii / GrahaAPI
+MIT — © [Astro Shivanii](https://astroshivanii.com) / [GrahaAPI](https://grahaapi.com)
