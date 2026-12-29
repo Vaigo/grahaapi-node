@@ -29,7 +29,7 @@ export class GrahaAPI {
   }
 
   /**
-   * Call any of the 237 endpoints directly.
+   * Call any of the 253 endpoints directly.
    * @param {string} path   e.g. "/v1/kundli/full"
    * @param {object} [body] JSON request body
    */
@@ -76,7 +76,7 @@ export class GrahaAPI {
 
   /** Vimshottari dasha periods for a birth chart. */
   dasha(birth) {
-    return this.request("/v1/dasha/vimshottari", birth);
+    return this.request("/v1/dasha/full", birth);
   }
 
   /** Auspicious dates for a purpose within a ≤60-day range. */

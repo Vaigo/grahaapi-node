@@ -22,7 +22,7 @@ export class GrahaAPIError extends Error {
 
 export default class GrahaAPI {
   constructor(apiKey: string, options?: { baseUrl?: string });
-  /** Call any of the 237 endpoints directly. */
+  /** Call any of the 253 endpoints directly. */
   request<T = any>(path: string, body?: object, method?: string): Promise<T>;
   kundli<T = any>(birth: Birth): Promise<T>;
   panchang<T = any>(q: DatePlace): Promise<T>;

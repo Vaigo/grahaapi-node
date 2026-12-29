@@ -1,7 +1,7 @@
 {
   "name": "grahaapi",
-  "version": "0.1.0",
-  "description": "Vedic Astrology API client — Kundli, Panchang, Dasha, Kundli Milan, Muhurta, Numerology, Tarot and 237 endpoints. Hindi + English, free unlimited test mode.",
+  "version": "0.1.1",
+  "description": "Vedic Astrology API client — Kundli, Panchang, Dasha, Kundli Milan, Muhurta, Numerology, Tarot and more: 253 endpoints. Hindi + English, free unlimited test mode.",
   "type": "module",
   "main": "index.js",
   "types": "index.d.ts",
